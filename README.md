@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589/chnasa/one-line-real-laughs-life-with-ai-20261214/rank.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
 [![reward](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589/chnasa/one-line-real-laughs-life-with-ai-20261214/reward.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
 
-One original 124-character line about daily life with AI assistants — an autocorrect that turns "I'm outside" into "I'm outsourced," and a boss who approves in one minute. `main.py` writes the line to `/output/entry.txt`, deterministically, with no dependencies.
+One original 101-character line about daily life with AI assistants — a bedtime story request answered with a 40-slide deck on the moon's "synergies with sleep." `main.py` writes the line to `/output/entry.txt`, deterministically, with no dependencies.
 
 ## Run it
 

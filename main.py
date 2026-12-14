@@ -1,6 +1,6 @@
 """One Line, Real Laughs: Life With AI Assistants.
 
-Writes one original funny line (124 characters, under the 140 cap)
+Writes one original funny line (101 characters, under the 140 cap)
 about daily life with AI assistants to /output/entry.txt.
 Deterministic: no clock, no randomness, no network, no dependencies.
 """
@@ -8,8 +8,8 @@ Deterministic: no clock, no randomness, no network, no dependencies.
 import os
 
 LINE = (
-    'My assistant autocorrected "I\'m outside" to "I\'m outsourced," '
-    'and my boss replied in one minute: "Finally, some initiative."'
+    "I asked for a bedtime story; AI gave my toddler a 40-slide deck "
+    'on the moon\'s "synergies with sleep."'
 )
 
 
